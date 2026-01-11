@@ -1,0 +1,22 @@
+[
+    { "id": 1, "name": "Hydrating Face Cream", "ingredients": [1, 2] },
+    { "id": 2, "name": "Moisturizing Lip Balm", "ingredients": [3, 4] },
+    { "id": 3, "name": "Refreshing Toner", "ingredients": [5, 6, 7] },
+    { "id": 4, "name": "Exfoliating Scrub", "ingredients": [8, 9] },
+    { "id": 5, "name": "Vitamin C Serum", "ingredients": [10, 11, 12] },
+    { "id": 6, "name": "Nourishing Shampoo", "ingredients": [13, 14] },
+    { "id": 7, "name": "Conditioning Hair Mask", "ingredients": [15, 16, 17] },
+    { "id": 8, "name": "Anti-Aging Night Cream", "ingredients": [18, 19] },
+    { "id": 9, "name": "SPF 50 Sunscreen", "ingredients": [20, 21] },
+    { "id": 10, "name": "Cooling Eye Gel", "ingredients": [22, 23] },
+    { "id": 11, "name": "Hydrating Body Lotion", "ingredients": [24, 25] },
+    { "id": 12, "name": "Foot Repair Cream", "ingredients": [26, 27] },
+    { "id": 13, "name": "Hand Moisturizer", "ingredients": [28, 29, 30] },
+    { "id": 14, "name": "Charcoal Face Mask", "ingredients": [31, 32] },
+    { "id": 15, "name": "Rosewater Mist", "ingredients": [33, 34] },
+    { "id": 16, "name": "Detoxifying Clay Mask", "ingredients": [35, 36] },
+    { "id": 17, "name": "Brightening Facial Oil", "ingredients": [37, 38] },
+    { "id": 18, "name": "Deep Cleansing Milk", "ingredients": [39, 40, 41] },
+    { "id": 19, "name": "Anti-Dandruff Shampoo", "ingredients": [42, 43] },
+    { "id": 20, "name": "Natural Lip Balm", "ingredients": [44, 45] }
+  ]
